@@ -1,0 +1,8 @@
+assemble:
+    - from: assets
+      into: static
+demo-brand-global-js:
+    name: Demo Brand Global JS
+    scriptLocation: bottom
+    type: globalJS
+    url: js/global.js

@@ -1,0 +1,23 @@
+{
+	"fieldSets": [
+		{
+			"fields": [
+				{
+					"dataType": "int",
+					"defaultValue": "12",
+					"label": "Products to show",
+					"name": "maxProducts",
+					"type": "text"
+				},
+				{
+					"dataType": "int",
+					"defaultValue": "34869",
+					"label": "Channel ID",
+					"name": "channelId",
+					"type": "text"
+				}
+			],
+			"label": "Products"
+		}
+	]
+}

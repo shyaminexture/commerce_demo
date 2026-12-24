@@ -1,0 +1,189 @@
+/* Demo Brand: Clay overrides (brand colors for buttons, links and forms). */
+
+:root {
+	--demo-navy: #0b1f3a;
+	--demo-navy-light: #16406b;
+	--demo-green: #12b886;
+	--demo-green-dark: #0e9a70;
+	--demo-mint: #eaf4f1;
+	--demo-border: #e0eae6;
+	--demo-text: #4a5d73;
+}
+
+.btn-primary {
+	background-color: var(--demo-green);
+	border-color: var(--demo-green);
+	border-radius: 0.5rem;
+	color: var(--demo-navy);
+	font-weight: 700;
+}
+
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active {
+	background-color: var(--demo-green-dark);
+	border-color: var(--demo-green-dark);
+	color: var(--demo-navy);
+}
+
+.btn-secondary {
+	border-color: var(--demo-navy);
+	border-radius: 0.5rem;
+	color: var(--demo-navy);
+	font-weight: 600;
+}
+
+.btn-secondary:hover {
+	background-color: var(--demo-navy);
+	color: #fff;
+}
+
+a {
+	color: var(--demo-green-dark);
+}
+
+.form-control:focus {
+	border-color: var(--demo-green);
+	box-shadow: 0 0 0 0.2rem rgba(18, 184, 134, 0.25);
+}
+/* Demo Brand: site-wide look. Only plain CSS, no custom code. */
+
+body {
+	color: var(--demo-text, #4a5d73);
+	font-family: 'Segoe UI', system-ui, -apple-system, Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4 {
+	color: var(--demo-navy, #0b1f3a);
+	font-weight: 800;
+	letter-spacing: -0.01em;
+}
+
+/* Commerce: product cards in built-in collection displays and search results */
+.product-card,
+.card-type-asset,
+.commerce-card,
+.card {
+	border-color: var(--demo-border, #e0eae6);
+	border-radius: 0.75rem;
+	transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.product-card:hover,
+.card-type-asset:hover,
+.commerce-card:hover {
+	box-shadow: 0 1rem 2rem rgba(11, 31, 58, 0.14);
+	transform: translateY(-3px);
+}
+
+/* Commerce: price and add to cart */
+.price,
+.commerce-price,
+.price-container {
+	color: var(--demo-navy, #0b1f3a);
+	font-weight: 800;
+}
+
+.add-to-cart .btn,
+.commerce-add-to-cart .btn {
+	border-radius: 0.5rem;
+	font-weight: 700;
+}
+
+/* Commerce: mini cart, cart and checkout */
+.mini-cart .btn-primary,
+.checkout-container .btn-primary,
+.cart-root .btn-primary {
+	width: 100%;
+}
+
+.checkout-container,
+.cart-root {
+	border-radius: 0.75rem;
+}
+
+/* Product page */
+.product-detail .product-name,
+.product-detail h1 {
+	font-size: clamp(1.75rem, 4vw, 2.5rem);
+}
+
+/* Announcement bar and age popup (created by the Global JS extension) */
+.demo-announce {
+	background: var(--demo-green, #12b886);
+	color: var(--demo-navy, #0b1f3a);
+	font-size: 0.875rem;
+	font-weight: 700;
+	padding: 0.5rem 1rem;
+	text-align: center;
+}
+
+.demo-announce--warning {
+	background: var(--demo-navy, #0b1f3a);
+	color: #cfe9e0;
+	font-weight: 500;
+}
+
+.demo-age {
+	align-items: center;
+	background: rgba(11, 31, 58, 0.92);
+	display: flex;
+	inset: 0;
+	justify-content: center;
+	padding: 1rem;
+	position: fixed;
+	z-index: 100000;
+}
+
+.demo-age__box {
+	background: #fff;
+	border-radius: 1rem;
+	max-width: 28rem;
+	padding: 2.5rem 2rem;
+	text-align: center;
+	width: 100%;
+}
+
+.demo-age__title {
+	color: var(--demo-navy, #0b1f3a);
+	font-size: 1.75rem;
+	margin-bottom: 0.75rem;
+}
+
+.demo-age__text {
+	margin-bottom: 1.5rem;
+}
+
+.demo-age__actions {
+	display: flex;
+	gap: 0.75rem;
+	justify-content: center;
+}
+
+.demo-age__button {
+	border: 2px solid var(--demo-navy, #0b1f3a);
+	border-radius: 0.5rem;
+	cursor: pointer;
+	font-weight: 700;
+	padding: 0.75rem 1.5rem;
+}
+
+.demo-age__button--yes {
+	background: var(--demo-green, #12b886);
+	border-color: var(--demo-green, #12b886);
+	color: var(--demo-navy, #0b1f3a);
+}
+
+.demo-age__button--no {
+	background: #fff;
+	color: var(--demo-navy, #0b1f3a);
+}
+
+.demo-age__blocked {
+	color: #b42318;
+	font-weight: 600;
+	margin-top: 1rem;
+}

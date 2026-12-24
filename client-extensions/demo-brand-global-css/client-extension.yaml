@@ -1,0 +1,7 @@
+assemble:
+    - from: assets
+      into: static
+demo-brand-global-css:
+    name: Demo Brand Global CSS
+    type: globalCSS
+    url: css/global.css

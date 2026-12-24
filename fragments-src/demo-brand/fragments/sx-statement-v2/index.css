@@ -1,0 +1,13 @@
+.sx-st{max-width:1440px;margin:0 auto;padding:176px 40px;text-align:center;box-sizing:border-box}
+.sx-st__h{font:300 56px/78.4px "Inter",Arial,sans-serif;color:#231F20;margin:0 0 70px}
+.sx-st__row{display:flex;align-items:center;justify-content:space-between;gap:30px}
+.sx-st__col{list-style:none;margin:0;padding:0;font:300 16px/25.6px "Roboto Mono",monospace;text-transform:uppercase;color:#231F20;flex:1}
+.sx-st__col li{padding:16px 0}
+.sx-st__col li:before{content:"\2726";margin-right:12px}
+.sx-st__col--l{text-align:left}.sx-st__col--r{text-align:right}
+.sx-st__col--r li:before{content:"";margin:0}.sx-st__col--r li:after{content:"\2726";margin-left:12px}
+.sx-st__can{width:300px;height:300px;border-radius:50%;background:radial-gradient(circle at 50% 28%,#fff 0,#A9C7E8 70%);box-shadow:0 30px 50px rgba(0,0,0,.2),inset 0 0 0 12px #fff;display:flex;flex-direction:column;align-items:center;justify-content:center;animation:sxspin 6s ease-in-out infinite;flex:none}
+.sx-st__can b{font:700 54px/1 "Inter",Arial,sans-serif;letter-spacing:-.04em;color:#231F20}
+.sx-st__can em{font:300 14px/20px "Roboto Mono",monospace;font-style:normal;text-transform:uppercase;color:#231F20}
+@keyframes sxspin{0%,100%{transform:rotate(-8deg) translateY(0)}50%{transform:rotate(8deg) translateY(-10px)}}
+@media(max-width:900px){.sx-st__h{font-size:34px;line-height:44px}.sx-st__row{flex-direction:column}.sx-st__col--l,.sx-st__col--r{text-align:center}.sx-st{padding:60px 20px}.sx-st__can{width:220px;height:220px}}

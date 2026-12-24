@@ -1,0 +1,44 @@
+{
+	"pageElement": {
+		"id": "494e62f0-5015-39bb-58e2-e003343d6d24",
+		"pageElements": [
+			{
+				"definition": {
+					"fragment": {
+						"key": "product-list"
+					},
+					"fragmentConfig": {
+						"maxProducts": 12,
+						"channelId": 34869
+					},
+					"fragmentFields": [
+						{
+							"id": "subtitle",
+							"value": {
+								"fragmentLink": {}
+							}
+						},
+						{
+							"id": "title",
+							"value": {
+								"fragmentLink": {}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"id": "af397ef1-d56f-3502-c1ca-cc86cc1ae440",
+				"type": "Fragment"
+			}
+		],
+		"type": "Root"
+	},
+	"settings": {
+		"colorSchemeName": "01",
+		"masterPage": {
+			"key": "demo-brand-master"
+		},
+		"themeName": "Classic"
+	},
+	"version": 1.1
+}

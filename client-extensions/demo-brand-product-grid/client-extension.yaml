@@ -1,0 +1,14 @@
+assemble:
+    - from: assets
+      into: static
+demo-brand-product-grid:
+    cssURLs:
+        - css/product-grid.css
+    htmlElementName: demo-product-grid
+    instanceable: true
+    name: Demo Product Grid
+    portletCategoryName: category.client-extensions
+    type: customElement
+    urls:
+        - js/product-grid.js
+    useESM: false

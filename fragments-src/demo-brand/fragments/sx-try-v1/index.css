@@ -1,0 +1,4 @@
+.sx-ty{min-height:340px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;text-align:center;padding:50px 40px;box-sizing:border-box}
+.sx-ty h2{font:300 36px/54px "Roboto Mono",monospace;text-transform:uppercase;color:#231F20;margin:0}
+.sx-ty p{font:300 15px/24px "Roboto Mono",monospace;text-transform:uppercase;margin:0 0 10px}
+@media(max-width:700px){.sx-ty h2{font-size:26px;line-height:36px}}

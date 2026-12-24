@@ -1,0 +1,28 @@
+[
+	{
+		"externalReferenceCode": "DEMOBRANDMAINNAV",
+		"name": "Main Navigation",
+		"menuItems": [
+			{
+				"friendlyURL": "/home",
+				"privateLayout": false,
+				"type": "layout"
+			},
+			{
+				"friendlyURL": "/shop",
+				"privateLayout": false,
+				"type": "layout"
+			},
+			{
+				"friendlyURL": "/about-us",
+				"privateLayout": false,
+				"type": "layout"
+			},
+			{
+				"friendlyURL": "/contact-us",
+				"privateLayout": false,
+				"type": "layout"
+			}
+		]
+	}
+]

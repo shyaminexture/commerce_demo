@@ -1,0 +1,144 @@
+demo-product-grid {
+	display: block;
+}
+
+.dpg {
+	background: #f7faf9;
+	padding: 4rem 1.5rem;
+}
+
+.dpg__title {
+	color: #0b1f3a;
+	font-size: clamp(1.75rem, 4vw, 2.5rem);
+	font-weight: 800;
+	margin: 0 auto 2rem;
+	max-width: 78rem;
+	text-align: center;
+}
+
+.dpg__status {
+	color: #4a5d73;
+	text-align: center;
+}
+
+.dpg__grid {
+	display: grid;
+	gap: 1.5rem;
+	grid-template-columns: repeat(4, 1fr);
+	margin: 0 auto;
+	max-width: 78rem;
+}
+
+.dpg__card {
+	background: #fff;
+	border: 1px solid #e0eae6;
+	border-radius: 0.75rem;
+	display: flex;
+	flex-direction: column;
+	overflow: hidden;
+	position: relative;
+	transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.dpg__card:hover {
+	box-shadow: 0 1rem 2rem rgba(11, 31, 58, 0.14);
+	transform: translateY(-4px);
+}
+
+.dpg__badge {
+	background: #12b886;
+	border-radius: 50rem;
+	color: #0b1f3a;
+	font-size: 0.75rem;
+	font-weight: 700;
+	left: 0.75rem;
+	padding: 0.25rem 0.75rem;
+	position: absolute;
+	top: 0.75rem;
+	z-index: 1;
+}
+
+.dpg__image {
+	aspect-ratio: 1 / 1;
+	background: #eaf4f1;
+	object-fit: cover;
+	width: 100%;
+}
+
+.dpg__body {
+	display: flex;
+	flex: 1;
+	flex-direction: column;
+	padding: 1.25rem;
+}
+
+.dpg__name {
+	color: #0b1f3a;
+	font-size: 1.125rem;
+	font-weight: 700;
+	margin: 0 0 0.5rem;
+}
+
+.dpg__text {
+	color: #4a5d73;
+	flex: 1;
+	font-size: 0.9375rem;
+	margin: 0 0 1rem;
+}
+
+.dpg__price {
+	color: #0b1f3a;
+	margin: 0 0 1rem;
+}
+
+.dpg__button {
+	background: #0b1f3a;
+	border-radius: 0.5rem;
+	color: #fff;
+	font-weight: 700;
+	padding: 0.75rem 1rem;
+	text-align: center;
+	text-decoration: none;
+}
+
+.dpg__button:hover {
+	background: #12b886;
+	color: #0b1f3a;
+	text-decoration: none;
+}
+
+@media (max-width: 62rem) {
+	.dpg__grid {
+		grid-template-columns: repeat(2, 1fr);
+	}
+}
+
+@media (max-width: 40rem) {
+	.dpg__grid {
+		grid-template-columns: 1fr;
+	}
+}
+
+.dpg__chips {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.375rem;
+	margin-bottom: 0.875rem;
+}
+
+.dpg__chip {
+	background: #eaf4f1;
+	border: 1px solid #cfe9e0;
+	border-radius: 50rem;
+	color: #0b7a62;
+	font-size: 0.8125rem;
+	font-weight: 700;
+	padding: 0.125rem 0.625rem;
+}
+
+.dpg__per {
+	color: #0b7a62;
+	display: block;
+	font-size: 0.8125rem;
+	font-weight: 600;
+}

@@ -1,0 +1,11 @@
+{
+	"friendlyURL": "/shop",
+	"hidden": false,
+	"name": "Shop",
+	"name_i18n": {
+		"en_US": "Shop"
+	},
+	"private": false,
+	"system": false,
+	"type": "Content"
+}

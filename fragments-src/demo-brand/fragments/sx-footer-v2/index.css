@@ -1,0 +1,14 @@
+.sx-ft{background:#231F20;color:#fff;min-height:540px;font-family:"Inter",Arial,sans-serif;border-top:1px solid rgba(255,255,255,.12)}
+.sx-ft__in{max-width:1440px;margin:0 auto;padding:60px 40px 30px;box-sizing:border-box;min-height:540px;display:flex;flex-direction:column}
+.sx-ft__top{display:grid;grid-template-columns:2fr 1fr 1fr 1fr 1fr;gap:40px}
+.sx-ft__logo{font:700 44px/1 "Inter",Arial,sans-serif;letter-spacing:-.04em;color:#fff;text-decoration:none}
+.sx-ft__logo:hover{color:#fff;text-decoration:none}
+.sx-ft__brand p{font:300 15px/24px "Inter",Arial,sans-serif;max-width:340px;margin:20px 0 0;color:rgba(255,255,255,.8)}
+.sx-ft__col h4{font:300 14px/20px "Roboto Mono",monospace;text-transform:uppercase;color:#fff;margin:0 0 18px}
+.sx-ft__col a{display:block;font:300 15px/24px "Inter",Arial,sans-serif;color:rgba(255,255,255,.8);text-decoration:none;padding:5px 0}
+.sx-ft__col a:hover{color:#fff;text-decoration:underline}
+.sx-ft__big{font:700 160px/1 "Inter",Arial,sans-serif;letter-spacing:-.06em;color:rgba(255,255,255,.07);margin:auto 0 0;padding-top:20px;white-space:nowrap;overflow:hidden}
+.sx-ft__warn{font:300 13px/20px "Roboto Mono",monospace;text-transform:uppercase;color:rgba(255,255,255,.75);margin:30px 0 26px;max-width:900px}
+.sx-ft__bot{display:flex;justify-content:space-between;border-top:1px solid rgba(255,255,255,.15);padding-top:22px;font:300 13px/20px "Roboto Mono",monospace;text-transform:uppercase;color:rgba(255,255,255,.7)}
+.sx-ft__soc{display:flex;gap:24px}.sx-ft__soc a{color:rgba(255,255,255,.7);text-decoration:none}.sx-ft__soc a:hover{color:#fff}
+@media(max-width:900px){.sx-ft__top{grid-template-columns:1fr 1fr}.sx-ft__brand{grid-column:1/-1}.sx-ft__big{font-size:120px}.sx-ft__in{padding:50px 20px 30px}.sx-ft__bot{flex-direction:column;gap:12px}}

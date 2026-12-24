@@ -1,0 +1,14 @@
+body,body p,body a,body li,body button,body input{font-family:"Inter","Helvetica Neue",Arial,sans-serif}
+body{font-size:15px;line-height:24px;color:rgba(0,0,0,.81)}
+.sx-warn{font-size:28px!important;line-height:36px!important;padding:50px 40px!important;height:180px;min-height:0!important}
+.sx-hero{background:linear-gradient(100deg,#0d0d0f 0%,#25262a 55%,#5b6470 100%);color:#fff;min-height:534px;display:flex;align-items:center;font-family:var(--sx-sans,Inter,sans-serif)}
+.sx-hero__in{max-width:1440px;width:100%;margin:0 auto;padding:60px 40px;display:flex;align-items:center;justify-content:space-between;gap:40px;box-sizing:border-box}
+.sx-hero__h1{font:300 66px/72.6px var(--sx-sans,Inter,sans-serif);color:#fff;margin:0 0 28px}
+.sx-hero__h1 b{font-weight:700}
+.sx-hero__list{list-style:none;margin:0 0 36px;padding:0;font:300 16px/25.6px var(--sx-mono,"Roboto Mono",monospace);text-transform:uppercase}
+.sx-hero__list li:before{content:"\2726";margin-right:12px}
+.sx-hero__can{width:260px;height:260px;border-radius:50%;background:radial-gradient(circle at 50% 30%,#cfe0f5 0,#A9C7E8 60%);box-shadow:0 30px 60px rgba(0,0,0,.45),0 0 0 14px rgba(255,255,255,.9) inset;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#231F20;margin-right:120px;transform:rotate(-12deg)}
+.sx-hero__can span{font:700 44px/1 var(--sx-sans,Inter,sans-serif);letter-spacing:-.04em}
+.sx-hero__can em{font:500 14px/20px var(--sx-mono,monospace);font-style:normal;margin-top:6px}
+.sx-hero__can small{font:300 12px/18px var(--sx-mono,monospace)}
+@media(max-width:900px){.sx-hero__h1{font-size:44px;line-height:50px}.sx-hero__can{display:none}.sx-hero__in{padding:48px 20px}}

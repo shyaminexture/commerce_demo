@@ -1,0 +1,6 @@
+Source: https://commons.wikimedia.org/wiki/File:Peppermint_Plant.jpg
+License: CC0 1.0 Universal
+License URL: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+Artist: Joshua T Polito
+Original: https://upload.wikimedia.org/wikipedia/commons/f/f1/Peppermint_Plant.jpg
+Purpose: Generic licensed placeholder for the Mint Energy Pouches demo product

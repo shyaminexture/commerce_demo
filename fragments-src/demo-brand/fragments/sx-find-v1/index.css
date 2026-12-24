@@ -1,0 +1,11 @@
+.sx-fd{background:#F7F7F7;min-height:487px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:60px 40px;box-sizing:border-box;text-align:center}
+.sx-fd h2{font:300 56px/84px "Inter",Arial,sans-serif;color:#231F20;text-transform:capitalize;margin:0 0 28px}
+.sx-fd__l{display:flex;gap:22px;flex-wrap:wrap;justify-content:center;font:300 15px/24px "Roboto Mono",monospace;text-transform:uppercase;color:#231F20;margin:0}
+.sx-fb{min-height:180px;background:#fff;border-top:1px solid #E3E3E3;border-bottom:1px solid #E3E3E3;display:flex;align-items:center;justify-content:center;gap:40px;flex-wrap:wrap;padding:30px 40px;box-sizing:border-box}
+.sx-fb h3{font:300 16px/25.6px "Roboto Mono",monospace;text-transform:uppercase;color:#231F20;margin:0}
+.sx-fb__f{display:flex;gap:10px}
+.sx-fb__f input{width:300px;height:50px;border:1px solid #D9D9D9;border-radius:100px;padding:0 22px;font:300 15px/24px "Inter",Arial,sans-serif}
+.sx-fb__f button{height:50px;padding:0 28px;border-radius:100px;border:1px solid #231F20;background:#231F20;color:#fff;font:500 15px/24px "Inter",Arial,sans-serif;text-transform:uppercase;cursor:pointer}
+.sx-fb__f button:hover{background:#fff;color:#231F20}
+.sx-fb p{font:300 13px/20px "Roboto Mono",monospace;text-transform:uppercase;margin:0}
+@media(max-width:900px){.sx-fd h2{font-size:34px;line-height:44px}.sx-fb__f input{width:100%}.sx-fb__f{width:100%}}

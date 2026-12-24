@@ -1,0 +1,9 @@
+.sx-nl{background:#231F20;color:#fff;min-height:220px;display:flex;align-items:center;border-top:1px solid rgba(255,255,255,.12);font-family:"Inter",Arial,sans-serif}
+.sx-nl__in{max-width:1440px;width:100%;margin:0 auto;padding:40px 40px;box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:40px}
+.sx-nl h2{font:300 40px/48px "Inter",Arial,sans-serif;text-transform:uppercase;color:#fff;margin:0}
+.sx-nl__form{display:flex;gap:10px;flex:none}
+.sx-nl__form input{width:360px;height:50px;border-radius:100px;border:1px solid #fff;background:transparent;color:#fff;padding:0 24px;font:300 15px/24px "Inter",Arial,sans-serif}
+.sx-nl__form input::placeholder{color:rgba(255,255,255,.7)}
+.sx-nl__btn{width:200px;height:50px;border-radius:100px;border:1px solid #fff;background:#fff;color:#231F20;font:500 15px/24px "Inter",Arial,sans-serif;text-transform:uppercase;cursor:pointer;transition:.2s}
+.sx-nl__btn:hover{background:transparent;color:#fff}
+@media(max-width:900px){.sx-nl__in{flex-direction:column;align-items:flex-start;padding:40px 20px}.sx-nl h2{font-size:26px;line-height:34px}.sx-nl__form{flex-direction:column;width:100%}.sx-nl__form input{width:100%;box-sizing:border-box}.sx-nl__btn{width:100%}}

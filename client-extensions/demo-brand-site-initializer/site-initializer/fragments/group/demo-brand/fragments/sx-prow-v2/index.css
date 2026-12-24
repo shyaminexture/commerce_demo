@@ -1,0 +1,20 @@
+.sx-pr{max-width:1440px;margin:0 auto;padding:81px 40px 40px;box-sizing:border-box}
+.sx-pr__top{display:flex;justify-content:space-between}
+.sx-pr__top h3{font:300 16px/25.6px "Roboto Mono",monospace;text-transform:uppercase;color:#231F20;margin:0}
+/* live Commerce product row (Product Publisher) */
+.portlet-body .product-card-tiles,.product-card-tiles{display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr))!important;gap:24px!important;max-width:1440px;margin:0 auto;padding:0 40px 20px;box-sizing:border-box}
+.product-card-tiles .cp-renderer{width:auto!important;max-width:none!important;flex:none!important;padding:0!important;margin:0!important}
+.product-card-tiles .card{border:0!important;box-shadow:none!important;background:transparent!important;text-align:center;height:100%}
+.product-card-tiles .card-item-first{background:#fff;overflow:hidden}
+.product-card-tiles .product-card-picture{width:100%;aspect-ratio:1/1;object-fit:contain;mix-blend-mode:multiply;filter:brightness(1.06) contrast(1.12);transition:transform .25s}
+.product-card-tiles .card:hover .product-card-picture{transform:translateY(-6px) rotate(-3deg)}
+.product-card-tiles .card-body{padding:10px 0 0!important}
+.product-card-tiles .card-subtitle,.product-card-tiles .add-to-cart,.product-card-tiles .autofit-row,.product-card-tiles .compare-checkbox,.product-card-tiles .aspect-ratio-item-bottom-left{display:none!important}
+.product-card-tiles .card-title,.product-card-tiles .card-title a{font:500 18px/26px "Inter",Arial,sans-serif!important;color:#231F20!important;text-decoration:none}
+.product-card-tiles .card-text,.product-card-tiles .card-text *{font:600 16px/24px "Inter",Arial,sans-serif!important;color:#231F20!important;justify-content:center}
+.product-card-tiles .text-truncate{overflow:visible;text-overflow:clip;white-space:normal}
+/* hide the old static cards, keep the "Shop all flavors" button */
+.sx-bs__top,.sx-bs__grid{display:none!important}
+.sx-bs{padding:10px 40px 90px!important}
+.product-card-tiles .price-label{display:none!important}
+.product-card-tiles .card-item-first{aspect-ratio:1/1}

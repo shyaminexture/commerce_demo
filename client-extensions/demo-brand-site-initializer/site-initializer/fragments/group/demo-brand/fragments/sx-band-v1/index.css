@@ -1,0 +1,5 @@
+.sx-band{background:linear-gradient(110deg,#0f1c2b 0%,#1f3b57 45%,#6f9fc4 100%);min-height:352px;display:flex;align-items:center;color:#fff}
+.sx-band__in{max-width:1440px;width:100%;margin:0 auto;padding:40px;box-sizing:border-box}
+.sx-band h2{font:300 54px/70.2px "Roboto Mono",monospace;color:#fff;margin:0}
+.sx-band p{font:300 24px/32px "Roboto Mono",monospace;margin:14px 0 0;letter-spacing:.3em}
+@media(max-width:700px){.sx-band h2{font-size:32px;line-height:42px}}

@@ -1,0 +1,6 @@
+.sx-ss{max-width:1440px;margin:0 auto;padding:72px 40px 80px;box-sizing:border-box;text-align:center;min-height:754px}
+.sx-ss h2{font:300 56px/78.4px "Inter",Arial,sans-serif;color:#231F20;text-transform:capitalize;margin:0 0 56px}
+.sx-ss__row{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.sx-ss__img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.sx-ss__s h3{font:500 22px/33px "Roboto Mono",monospace;text-transform:uppercase;color:#000;margin:22px 0 0}
+@media(max-width:900px){.sx-ss{padding:48px 20px;min-height:0}.sx-ss h2{font-size:34px;line-height:44px}.sx-ss__row{grid-template-columns:1fr}}

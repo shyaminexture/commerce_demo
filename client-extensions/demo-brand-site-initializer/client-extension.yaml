@@ -1,0 +1,19 @@
+assemble:
+    - from: site-initializer
+      into: site-initializer
+demo-brand-site-initializer:
+    name: Demo Brand Store
+    oAuthApplicationHeadlessServer: demo-brand-site-initializer-oauth-application-headless-server
+    siteExternalReferenceCode: DEMO_BRAND_STORE
+    siteName: Demo Brand Store
+    type: siteInitializer
+demo-brand-site-initializer-oauth-application-headless-server:
+    name: Demo Brand Site Initializer OAuth Application Headless Server
+    scopes:
+        - Liferay.Headless.Admin.Site.everything
+        - Liferay.Headless.Delivery.everything
+        - Liferay.Headless.Admin.Taxonomy.everything
+        - Liferay.Headless.Commerce.Admin.Catalog.everything
+        - Liferay.Headless.Commerce.Admin.Channel.everything
+        - Liferay.Headless.Commerce.Admin.Pricing.everything
+    type: oAuthApplicationHeadlessServer

@@ -1,0 +1,269 @@
+{
+	"pageElement": {
+		"id": "1402205c-aa85-c9a5-3e90-aac1f394fc17",
+		"pageElements": [
+			{
+				"definition": {
+					"fragment": {
+						"key": "sx-hero-v4"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "cta",
+							"value": {
+								"fragmentLink": {
+									"value": {
+										"href": {
+											"value": "/web/ecommerce_demo/shop"
+										}
+									}
+								}
+							}
+						},
+						{
+							"id": "l1",
+							"value": {
+								"fragmentLink": {}
+							}
+						},
+						{
+							"id": "l2",
+							"value": {
+								"fragmentLink": {}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"id": "b6bb43e3-0ea3-7edc-41dc-9289d0fb3085",
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "sx-prow-v2"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [],
+					"indexed": true
+				},
+				"id": "c28ad034-50d6-5ad0-29ff-028e8fda9c97",
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"widgetInstance": {
+						"widgetConfig": {},
+						"widgetName": "com_liferay_commerce_product_content_web_internal_portlet_CPPublisherPortlet"
+					}
+				},
+				"id": "6e6c6aa5-cdd2-7081-7f79-acdef5b9305c",
+				"type": "Widget"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "sx-bestsellers-v2"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [],
+					"indexed": true
+				},
+				"id": "c8552e15-6a52-8fe7-db59-37bb482c33c5",
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "sx-statement-v2"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "h",
+							"value": {
+								"fragmentLink": {}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"id": "e0d544cd-2d65-400b-4a83-52fa59df53bc",
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "sx-refill-v1"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "cta",
+							"value": {
+								"fragmentLink": {
+									"value": {
+										"href": {
+											"value": "/web/ecommerce_demo/shop"
+										}
+									}
+								}
+							}
+						},
+						{
+							"id": "t",
+							"value": {
+								"fragmentLink": {}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"id": "c184411f-8d47-f3f7-1a3f-661babc5b137",
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "sx-variety-v4"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "t",
+							"value": {
+								"fragmentLink": {}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"id": "9d629510-0c7b-1a60-1928-3abe56fcae86",
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "sx-band-v1"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "t",
+							"value": {
+								"fragmentLink": {}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"id": "ff345f28-b8d0-2f15-eed4-2025413ed581",
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "sx-balance-v2"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "t",
+							"value": {
+								"fragmentLink": {}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"id": "43922f85-ebc4-47b5-1c9a-05b7033bda5d",
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "sx-strip-v2"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [],
+					"indexed": true
+				},
+				"id": "5c0437d0-e687-3d37-b5e5-81712f09a15a",
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "sx-steps-v2"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "t",
+							"value": {
+								"fragmentLink": {}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"id": "a535c13e-535f-3cde-b3ae-aa39aa5d52c5",
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "sx-find-v1"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "t",
+							"value": {
+								"fragmentLink": {}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"id": "f04aee2c-5f04-dfa3-3f8c-a5cacae242fd",
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "sx-try-v1"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "t",
+							"value": {
+								"fragmentLink": {}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"id": "85366e8f-9369-832f-33f2-5d15168a339f",
+				"type": "Fragment"
+			}
+		],
+		"type": "Root"
+	},
+	"settings": {
+		"colorSchemeName": "01",
+		"masterPage": {
+			"key": "demo-brand-master"
+		},
+		"themeName": "Classic",
+		"themeSettings": {
+			"lfr-theme:regular:show-header": "false",
+			"lfr-theme:regular:wrap-widget-page-content": "false",
+			"lfr-theme:regular:show-header-search": "false",
+			"lfr-theme:regular:show-footer": "false"
+		}
+	},
+	"version": 1.1
+}

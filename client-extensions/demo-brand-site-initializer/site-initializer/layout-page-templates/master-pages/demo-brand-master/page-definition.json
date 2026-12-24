@@ -1,0 +1,146 @@
+{
+	"pageElement": {
+		"id": "6ba26122-1aca-f900-db51-dca4386ff0e4",
+		"pageElements": [
+			{
+				"definition": {
+					"fragment": {
+						"key": "sx-bars-v3"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "promo",
+							"value": {
+								"fragmentLink": {}
+							}
+						},
+						{
+							"id": "warn",
+							"value": {
+								"fragmentLink": {},
+								"text": {
+									"value_i18n": {
+										"en_US": "<span class=\"text-light\">W</span>\n\n<span class=\"text-secondary\"><span class=\"text-light\">A</span></span>\n\n<span class=\"text-light\">RNING: This product contains caffeine. Not for children, pregnant or nursing women.</span>"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"id": "2805bef8-4e9e-a747-f6a6-bdbbcf8e8043",
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "sx-header-v3"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "logo",
+							"value": {
+								"fragmentLink": {
+									"value": {
+										"href": {
+											"value": "/web/ecommerce_demo/home"
+										}
+									}
+								},
+								"text": {
+									"value_i18n": {
+										"en_US": "demo"
+									}
+								}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"id": "128ad9de-69f4-90ae-34a5-98ee0b4068b6",
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "sx-cart-v2"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [],
+					"indexed": true
+				},
+				"id": "e17991f4-ce80-d51f-b347-7cfa90840cff",
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "COMMERCE_CART_FRAGMENTS-mini-cart"
+					},
+					"fragmentConfig": {
+						"displayTotalItemsQuantity": true,
+						"iconColor": "var(--gray-600)"
+					},
+					"fragmentFields": [],
+					"indexed": true
+				},
+				"id": "63a557ca-398b-ef40-f0a7-2eebc9efe6ca",
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragmentSettings": {
+						"unallowedFragments": []
+					}
+				},
+				"id": "e02b17a2-77b2-70ff-feb9-a6f11b209813",
+				"type": "DropZone"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "sx-newsletter-v2"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [
+						{
+							"id": "t",
+							"value": {
+								"fragmentLink": {}
+							}
+						}
+					],
+					"indexed": true
+				},
+				"id": "e39f8f3c-e31a-2c87-8542-ff508241bcd7",
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragment": {
+						"key": "sx-footer-v2"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [],
+					"indexed": true
+				},
+				"id": "61de63fb-d83c-2cea-d13b-05bc9544aa1d",
+				"type": "Fragment"
+			}
+		],
+		"type": "Root"
+	},
+	"settings": {
+		"colorSchemeName": "01",
+		"themeName": "Classic",
+		"themeSettings": {
+			"lfr-theme:regular:show-header-search": "false",
+			"lfr-theme:regular:show-header": "false",
+			"lfr-theme:regular:show-footer": "false",
+			"lfr-theme:regular:wrap-widget-page-content": "false"
+		}
+	},
+	"version": 1.1
+}

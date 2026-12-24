@@ -1,0 +1,14 @@
+.sx-rf{display:grid;grid-template-columns:60px 1fr 1fr;min-height:651px;font-family:"Inter",Arial,sans-serif}
+.sx-rf__side{background:#231F20;color:#fff;position:relative;overflow:hidden}
+.sx-rf__side span{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-90deg);white-space:nowrap;font:300 14px/20px "Roboto Mono",monospace;text-transform:uppercase;letter-spacing:.08em}
+.sx-rf__img{background:linear-gradient(135deg,#dfe8f2,#b9cfe8);display:flex;align-items:center;justify-content:center}
+.sx-rf__bag{width:300px;height:400px;border-radius:18px 18px 10px 10px;background:linear-gradient(160deg,#fff,#cfe0f5);box-shadow:0 30px 50px rgba(0,0,0,.25);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#231F20;transform:rotate(-5deg)}
+.sx-rf__bag b{font:700 54px/1 "Inter",Arial,sans-serif;letter-spacing:-.04em}
+.sx-rf__bag em{font:300 14px/20px "Roboto Mono",monospace;font-style:normal;text-transform:uppercase;margin-top:10px}
+.sx-rf__bag small{font:300 12px/18px "Roboto Mono",monospace}
+.sx-rf__panel{background:#231F20;color:#fff;display:flex;flex-direction:column;justify-content:center;padding:60px 80px}
+.sx-rf__panel h2{font:300 46px/46px "Inter",Arial,sans-serif;color:#fdfdfd;margin:0 0 20px}
+.sx-rf__p{font:300 16px/26px "Inter",Arial,sans-serif;color:#fff;max-width:410px;margin:0 0 36px}
+.sx-rf__btn{width:410px;max-width:100%;min-height:60px;letter-spacing:.03em}
+.sx-rf__g{font:300 14px/20px "Roboto Mono",monospace;text-transform:uppercase;margin:28px 0 0;color:#fff}
+@media(max-width:900px){.sx-rf{grid-template-columns:1fr}.sx-rf__side{display:none}.sx-rf__img{min-height:360px}.sx-rf__panel{padding:48px 24px}}

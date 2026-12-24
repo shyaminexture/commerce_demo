@@ -1,0 +1,22 @@
+.sx-bs{max-width:1440px;margin:0 auto;padding:81px 40px 95px;box-sizing:border-box;font-family:"Inter",Arial,sans-serif}
+.sx-bs__top{display:flex;justify-content:space-between;margin-bottom:40px}
+.sx-bs__top h3{font:300 16px/25.6px "Roboto Mono",monospace;text-transform:uppercase;color:#231F20;margin:0}
+.sx-bs__grid{display:grid;grid-template-columns:repeat(6,1fr);gap:24px}
+.sx-card{position:relative;display:block;text-align:center;text-decoration:none;color:#231F20}
+.sx-card:hover{text-decoration:none;color:#231F20}
+.sx-card__img{aspect-ratio:1/1;display:flex;align-items:center;justify-content:center}
+.sx-can{width:78%;aspect-ratio:1/1;border-radius:50%;background:radial-gradient(circle at 50% 28%,#fff 0,var(--c) 70%);box-shadow:0 18px 28px rgba(0,0,0,.16),inset 0 0 0 7px #fff;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:transform .25s}
+.sx-card:hover .sx-can{transform:translateY(-6px) rotate(-4deg)}
+.sx-can b{font:700 26px/1 "Inter",Arial,sans-serif;letter-spacing:-.04em}
+.sx-can em{font:300 11px/16px "Roboto Mono",monospace;font-style:normal;text-transform:uppercase;margin-top:4px}
+.sx-card__r{font:300 12px/18px "Roboto Mono",monospace;margin:14px 0 4px;color:#231F20}
+.sx-card__r span{opacity:.6}
+.sx-card h4{font:500 18px/26px "Inter",Arial,sans-serif;color:#231F20;margin:0}
+.sx-card__s{font:300 13px/20px "Roboto Mono",monospace;text-transform:uppercase;margin:2px 0}
+.sx-card__p{font:600 16px/24px "Inter",Arial,sans-serif;margin:4px 0 10px}
+.sx-card__m{display:flex;gap:6px;justify-content:center;margin:0}
+.sx-card__m i{font:400 11px/1 "Roboto Mono",monospace;font-style:normal;background:#F7F7F7;border-radius:100px;padding:7px 10px}
+.sx-card__tag{position:absolute;top:0;right:4px;z-index:2;background:#C9B27C;color:#231F20;font:500 12px/1 "Inter",Arial,sans-serif;padding:7px 12px;border-radius:100px}
+.sx-bs__cta{text-align:center;margin-top:48px}
+@media(max-width:1100px){.sx-bs__grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:640px){.sx-bs{padding:40px 20px}.sx-bs__grid{grid-template-columns:repeat(2,1fr);gap:12px}.sx-bs__top{display:none}}
